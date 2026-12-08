@@ -1,0 +1,26 @@
+# Local API keys & sensitive configs (NEVER commit!)
+ai_config.ini
+*.ini
+
+# Build outputs & binaries
+build/
+out/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.res
+
+# Visual Studio / IDE files
+.vs/
+*.sln
+*.vcxproj*
+*.user
+.vscode/
+.idea/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
